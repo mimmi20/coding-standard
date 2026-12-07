@@ -42,7 +42,7 @@
   "require-dev": {
     "ergebnis/composer-normalize": "^2.59.0",
     "jbelien/phpstan-sarif-formatter": "^1.2.0",
-    "nikic/php-parser": "^5.9.0",
+    "nikic/php-parser": "^5.10.0",
     "phpstan/extension-installer": "^1.4.3",
     "phpstan/phpstan": "^2.3.7",
     "phpstan/phpstan-deprecation-rules": "^2.0.6",
